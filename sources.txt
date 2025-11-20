@@ -1,0 +1,11 @@
+D:\Coding\Projects\Work\StudyBuddy\src\com\studybuddy\Main.java
+D:\Coding\Projects\Work\StudyBuddy\src\com\studybuddy\model\StudySession.java
+D:\Coding\Projects\Work\StudyBuddy\src\com\studybuddy\model\Subject.java
+D:\Coding\Projects\Work\StudyBuddy\src\com\studybuddy\model\Task.java
+D:\Coding\Projects\Work\StudyBuddy\src\com\studybuddy\model\User.java
+D:\Coding\Projects\Work\StudyBuddy\src\com\studybuddy\service\AnalyticsService.java
+D:\Coding\Projects\Work\StudyBuddy\src\com\studybuddy\service\StudySessionService.java
+D:\Coding\Projects\Work\StudyBuddy\src\com\studybuddy\service\SubjectService.java
+D:\Coding\Projects\Work\StudyBuddy\src\com\studybuddy\service\TaskService.java
+D:\Coding\Projects\Work\StudyBuddy\src\com\studybuddy\storage\FileStorageManager.java
+D:\Coding\Projects\Work\StudyBuddy\src\com\studybuddy\ui\MainMenu.java

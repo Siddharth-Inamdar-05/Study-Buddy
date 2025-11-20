@@ -1,0 +1,80 @@
+===== StudyBuddy Main Menu =====
+1. Manage Subjects
+2. Manage Tasks
+3. Study Sessions
+4. View Progress
+5. Exit
+Choose an option:
+--- Subject Management ---
+1. Add Subject
+2. View Subjects
+3. Delete Subject
+4. Back
+Choose an option: Subject name: Target hours per week (integer): Subject added.
+
+--- Subject Management ---
+1. Add Subject
+2. View Subjects
+3. Delete Subject
+4. Back
+Choose an option:
+===== StudyBuddy Main Menu =====
+1. Manage Subjects
+2. Manage Tasks
+3. Study Sessions
+4. View Progress
+5. Exit
+Choose an option:
+--- Task Management ---
+1. Add Task
+2. Update Task Status
+3. View Tasks by Subject
+4. Delete Task
+5. Back
+Choose an option: Task title: Subject name: Due date (YYYY-MM-DD) or leave empty: Task added with id: 1
+
+--- Task Management ---
+1. Add Task
+2. Update Task Status
+3. View Tasks by Subject
+4. Delete Task
+5. Back
+Choose an option:
+===== StudyBuddy Main Menu =====
+1. Manage Subjects
+2. Manage Tasks
+3. Study Sessions
+4. View Progress
+5. Exit
+Choose an option:
+--- Study Session ---
+1. Add Session
+2. View Sessions by Subject
+3. Back
+Choose an option: Subject name: Date (YYYY-MM-DD) or leave empty for today: Hours spent (e.g., 1.5): No
+te (optional): Session logged: Math | 2025-11-20 | 1.5h - Good session                                 
+--- Study Session ---
+1. Add Session
+2. View Sessions by Subject
+3. Back
+Choose an option:
+===== StudyBuddy Main Menu =====
+1. Manage Subjects
+2. Manage Tasks
+3. Study Sessions
+4. View Progress
+5. Exit
+Choose an option: Subject name for progress (leave empty for all): Total time for Math: 1.50 hours     
+Task summary for Math:
+- Total tasks: 1
+- Completed: 0
+- In progress: 0
+- Pending: 1
+
+===== StudyBuddy Main Menu =====
+1. Manage Subjects
+2. Manage Tasks
+3. Study Sessions
+4. View Progress
+5. Exit
+Choose an option: Goodbye!

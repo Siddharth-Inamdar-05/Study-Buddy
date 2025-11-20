@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="200">
+  <rect width="100%" height="100%" fill="#2b2b2b" />
+  <text x="50%" y="40" font-family="Arial" font-size="20" fill="#ffffff" text-anchor="middle">StudyBuddy — Main Menu</text>
+  <text x="50" y="80" font-family="Courier New" font-size="14" fill="#cfcfcf">1. Manage Subjects</text>
+  <text x="50" y="105" font-family="Courier New" font-size="14" fill="#cfcfcf">2. Manage Tasks</text>
+  <text x="50" y="130" font-family="Courier New" font-size="14" fill="#cfcfcf">3. Study Sessions</text>
+  <text x="50" y="155" font-family="Courier New" font-size="14" fill="#cfcfcf">4. View Progress</text>
+  <text x="50" y="180" font-family="Courier New" font-size="14" fill="#cfcfcf">5. Exit</text>
+</svg>
